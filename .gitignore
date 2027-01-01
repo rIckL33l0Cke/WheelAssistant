@@ -1,0 +1,10 @@
+*.exe
+*.csv
+backup/
+out/
+build/*
+!build/icons.py
+!build/wheel.ico
+!build/pause.ico
+!build/live.png
+!build/pause.png
